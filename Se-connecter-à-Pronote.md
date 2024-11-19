@@ -12,6 +12,7 @@
 
 
 
+![Capture](https://github.com/user-attachments/assets/6eb14bc4-0c1f-4a85-84ec-300b397dcad2)
 
 
 ## Etape 2: Se connecter à l'ordinateur
@@ -20,7 +21,8 @@
 ## Etape 3: Accéder à un navigateurweb 
 1.Appuyer sur la touche clavier "Windows":
 
-![image de la touche clavier Windows](asset/image/télécharger%20(1).jfif)
+![Capture](https://github.com/user-attachments/assets/b4ca53a7-a7d8-4dfe-b657-3e7b7ad261ba)
+
 
 2.Taper au clavier "Google Chrome"
 
@@ -29,7 +31,8 @@
 ## Etape 4: Aller sur la plateforme Atrium
 1.Dans la barre de recherche, taper "Atrium"
 
-![image de l'accueil de Google](asset/image/OIP.jfif)
+![Capture](https://github.com/user-attachments/assets/8ea98981-40c4-406b-b66b-0ebcc859c78b)
+
 
 2. Cliquer sur le premier lien
 
@@ -42,4 +45,4 @@
 3. Cliqer sur l'onglet Pronote
 
 
-![image onglet pronote](asset/image/OIP%20(1).jfif)
+![Capture](https://github.com/user-attachments/assets/62193619-22d1-4474-8207-dca5cb43d053)
