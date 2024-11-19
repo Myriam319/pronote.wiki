@@ -5,6 +5,9 @@
 
 2.Appuyer sur le bouton "power":
 
+
+![Capture](https://github.com/user-attachments/assets/70efff9a-8215-497f-b6be-2b0aac879a3f)
+
 3.Vérifier que le cable RJ45 est branché
 
 
